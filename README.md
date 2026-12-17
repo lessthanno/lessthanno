@@ -1,10 +1,12 @@
 [![Hi, I’m Zihao Xiao. I lead an AI product team and write frontend code. Open to work.](./cover.jpg)](https://lessthanno.github.io/)
 
-[Portfolio](https://lessthanno.github.io/) · [Résumé (PDF)](https://lessthanno.github.io/resume.pdf) · [Writing](https://lessthanno.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/zihao-xiao-59385810a/) · [中文](https://lessthanno.github.io/zh/) · [日本語](https://lessthanno.github.io/ja/)
+[Personal website](https://lessthanno.github.io/) · [CV](https://lessthanno.github.io/cv/) · [Résumé (PDF)](https://lessthanno.github.io/resume.pdf) · [Writing](https://lessthanno.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/zihao-xiao-59385810a/) · [中文](https://lessthanno.github.io/zh/) · [日本語](https://lessthanno.github.io/ja/)
 
-I’m **Zihao Xiao (肖子浩)**. I lead a team of about 20 across AI and Web3. I work with customers, set product priorities and build core interfaces in React and TypeScript.
+I’m [**Zihao Xiao (肖子浩)**](https://lessthanno.github.io/), also known as [Haozi](https://bonjour.bio/r5pdwl). I lead a team of about 20 across product and engineering. As an **AI Agent Tech Lead**, I work with customers, set product priorities and build core interfaces in React and TypeScript.
 
-At [X-Agent](https://xagt.ai/), I led development of a workflow that lets people describe an app, preview it and publish it. At [XerpaAI](https://www.xerpaai.com/), I designed a way for marketing teams to plan content, publish it and use reader feedback to decide what to write next.
+At [X-Agent](https://lessthanno.github.io/#x-agent), I led development of a workflow that lets customers describe an app, preview it and publish it. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
+
+I also led delivery of [Tavi’s Telegram and wallet experience](https://lessthanno.github.io/#tavi) and designed how [XerpaAI](https://www.xerpaai.com/) helps marketing teams use reader feedback to plan their next story. At Happy Fair, I led product and engineering for [UXLINK](https://lessthanno.github.io/#uxlink).
 
 ### Projects you can try
 
