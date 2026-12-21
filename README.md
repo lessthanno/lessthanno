@@ -20,4 +20,4 @@ I also designed how [XerpaAI](https://www.xerpaai.com/) helps marketing teams us
 
 ### Let’s talk
 
-I’m looking for **frontend engineering or Tech Lead roles** on teams building AI agents. [Email me](mailto:xiaozihao92@gmail.com) or read [how I think about agents that keep working after a chat ends](https://lessthanno.github.io/blog/#personal-assistant).
+I’m open to **AI Engineer**, **AI Agent Engineer** and **AI Product Engineer** roles in Shanghai, Shenzhen and Hong Kong. I’m especially interested in teams where I can lead development and keep writing frontend code. [See the projects behind each role](https://lessthanno.github.io/cv/#roles). [Email me](mailto:xiaozihao92@gmail.com) or read [how I think about agents that keep working after a chat ends](https://lessthanno.github.io/blog/#personal-assistant).
