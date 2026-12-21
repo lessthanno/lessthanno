@@ -2,11 +2,15 @@
 
 [Personal website](https://lessthanno.github.io/) · [CV](https://lessthanno.github.io/cv/) · [Résumé (PDF)](https://lessthanno.github.io/resume.pdf) · [Writing](https://lessthanno.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/zihao-xiao-59385810a/) · [中文](https://lessthanno.github.io/zh/) · [日本語](https://lessthanno.github.io/ja/)
 
-I’m [**Zihao Xiao (肖子浩)**](https://lessthanno.github.io/), also known as [Haozi](https://bonjour.bio/r5pdwl). I lead a team of about 20 across product and engineering. As an **AI Agent Tech Lead**, I work with customers, set product priorities and build core interfaces in React and TypeScript.
+[**Zihao Xiao (Haozi) · 肖子浩**](https://lessthanno.github.io/) · **AI Agent Tech Lead**
 
-At [X-Agent](https://lessthanno.github.io/#x-agent), I led development of a workflow that lets customers describe an app, preview it and publish it. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
+I lead a product and engineering team of about 20. I work directly with customers, set priorities and build the core interfaces in React and TypeScript. I also go by [Haozi](https://bonjour.bio/r5pdwl).
 
-I also led delivery of [Tavi’s Telegram and wallet experience](https://lessthanno.github.io/#tavi) and designed how [XerpaAI](https://www.xerpaai.com/) helps marketing teams use reader feedback to plan their next story. At Happy Fair, I led product and engineering for [UXLINK](https://lessthanno.github.io/#uxlink).
+At [X-Agent](https://lessthanno.github.io/#x-agent), I built the preview and publishing tools so customers can test an app and share a working link. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
+
+For [Tavi](https://lessthanno.github.io/#tavi), an AI assistant on Telegram, I led the team that connected accounts and wallets. Users can ask for a quote, then decide whether to approve the transaction.
+
+I also designed how [XerpaAI](https://www.xerpaai.com/) helps marketing teams use reader feedback to plan their next story. At Happy Fair, I led product and engineering for [UXLINK](https://lessthanno.github.io/#uxlink).
 
 ### Projects you can try
 
