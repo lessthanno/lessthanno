@@ -6,11 +6,13 @@
 
 I lead a product and engineering team of about 20. I work directly with customers, set priorities and build the core interfaces in React and TypeScript. I also go by [Haozi](https://bonjour.bio/r5pdwl).
 
-At [X-Agent](https://lessthanno.github.io/#x-agent), I built the preview and publishing tools so customers can test an app and share a working link. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
+At [X-Agent](https://lessthanno.github.io/work/x-agent/), I built the preview and publishing tools so customers can test an app and share a working link. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
 
-For [Tavi](https://lessthanno.github.io/#tavi), an AI assistant on Telegram, I led the team that connected accounts and wallets. Users can ask for a quote, then decide whether to approve the transaction.
+For [Tavi](https://lessthanno.github.io/work/tavi/), an AI assistant on Telegram, I led the team that connected accounts and wallets. Users can ask for a quote, then decide whether to approve the transaction.
 
-I also designed how [XerpaAI](https://www.xerpaai.com/) helps marketing teams use reader feedback to plan their next story. At Happy Fair, I led product and engineering for [UXLINK](https://lessthanno.github.io/#uxlink).
+I also designed how [XerpaAI](https://lessthanno.github.io/work/xerpaai/) helps marketing teams use reader feedback to plan their next story. At Happy Fair, I led product and engineering for [UXLINK](https://lessthanno.github.io/#uxlink).
+
+[My X-Agent submission skill · code changes](https://github.com/xagentAI/xagt-plugin/commit/7fefdea23135dc652d0b3073c7417159705d92d4) · [Panel appearance as Haozi, X-Agent Tech Lead](https://luma.com/88etf2ms) · [Tavi product](https://testapp.xagt.ai/) · [XerpaAI product](https://www.xerpaai.com/)
 
 ### Projects you can try
 
