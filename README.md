@@ -17,7 +17,7 @@ I also designed how [XerpaAI](https://lessthanno.github.io/work/xerpaai/) helps 
 ### Projects you can try
 
 - [Layntra](https://github.com/lessthanno/Layntra) connects Codex to Figma so you can make, verify and undo design changes.
-- [Morning Tab](https://github.com/lessthanno/codex-morning-tab) gathers information from multiple sources and saves your progress locally.
+- [Morning Tab](https://github.com/lessthanno/codex-morning-tab) is my open-source MCP plugin for ChatGPT and Codex. I tested what happens when every source fails or two updates arrive at once. [Read the case and reproduce all six tests](https://lessthanno.github.io/work/morning-tab/#tests) · [CI run](https://github.com/lessthanno/codex-morning-tab/actions/runs/38733898612)
 - [Engram Agent](https://github.com/lessthanno/engram-agent) helps a new coding session pick up where the previous one ended.
 
 ### Let’s talk
