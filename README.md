@@ -30,6 +30,11 @@ At the X-Agent MCP hackathon, I merged 36 pull requests from 31 other GitHub acc
 
 I’m open to **AI Engineer**, **AI Agent Engineer** and **AI Product Engineer** roles in Shanghai, Shenzhen and Hong Kong. I also welcome conversations with teams in Japan. I’m especially interested in teams where I can lead development and keep writing frontend code. [See the projects behind each role](https://xiaozihao.github.io/cv/#roles). [Email me](mailto:xiaozihao92@gmail.com) or read [how I think about agents that keep working after a chat ends](https://xiaozihao.github.io/blog/#personal-assistant).
 
-### 日本の採用担当の方へ
+### [日本の採用・開発担当の方へ](https://xiaozihao.github.io/ja/)
 
-AIエンジニアの肖子浩（Zihao Xiao）です。約20名のチームを率い、TelegramのAIアシスタント「Tavi」のウォレット連携や、暗号資産決済に対応するSDK「Xpense」の開発に携わりました。[決済フローの解説](https://xiaozihao.github.io/ja/work/xpense/) · [日本語の職務経歴書](https://xiaozihao.github.io/ja/cv/)
+AIエンジニアの肖子浩（Zihao Xiao）です。約20名のチームを率いながら、React と TypeScript でプロダクトを開発しています。日本企業からの採用、リモートでの業務委託、共同開発のご相談を歓迎します。
+
+- **AIエージェント開発** — [X-Agent](https://xiaozihao.github.io/ja/work/x-agent/) で、顧客が自分でアプリを試して公開できる画面を実装し、作業を再開するためのソース復元を設計しました。[React の非同期処理を検証した記事](https://zenn.dev/lessthanno/articles/3077a9ebb487f6)
+- **ウォレットと決済** — Web3エンジニアとして [Tavi のウォレット連携](https://xiaozihao.github.io/ja/work/tavi/) を主導し、[Xpense の再送制御](https://xiaozihao.github.io/ja/work/xpense/) を実装しました。[USDC の桁数を検証した記事](https://qiita.com/lessthanno/items/9455bd573e0f3582cf44)
+
+[職務経歴書](https://xiaozihao.github.io/ja/cv/) · [日本語の技術記事](https://xiaozihao.github.io/ja/blog/) · [開発のご相談](https://xiaozihao.github.io/ja/#hire)
