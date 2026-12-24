@@ -1,6 +1,6 @@
 [![Hi, I’m Zihao Xiao. I lead an AI product team and write frontend code. Open to work.](./cover.jpg)](https://xiaozihao.github.io/)
 
-[Personal website](https://xiaozihao.github.io/) · [CV](https://xiaozihao.github.io/cv/) · [Résumé (PDF)](https://xiaozihao.github.io/resume.pdf) · [Writing](https://xiaozihao.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/zihao-xiao-59385810a/) · [中文](https://xiaozihao.github.io/zh/) · [日本語](https://xiaozihao.github.io/ja/)
+[Personal website](https://xiaozihao.github.io/) · [CV](https://xiaozihao.github.io/cv/) · [Résumé (PDF)](https://xiaozihao.github.io/resume.pdf) · [Writing](https://xiaozihao.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/zihao-xiao-59385810a/) · [中文](https://xiaozihao.github.io/zh/) · [日本語のポートフォリオ](https://xiaozihao.github.io/ja/) · [開発実績](#日本の採用担当者とエンジニアの方へ)
 
 [**Zihao Xiao (Haozi) · 肖子浩**](https://xiaozihao.github.io/) · **AI Engineer & AI Agent Tech Lead**
 
@@ -28,13 +28,16 @@ At the X-Agent MCP hackathon, I merged 36 pull requests from 31 other GitHub acc
 
 ### Let’s talk
 
-I’m open to **AI Engineer**, **AI Agent Engineer** and **AI Product Engineer** roles in Shanghai, Shenzhen and Hong Kong. I also welcome conversations with teams in Japan. I’m especially interested in teams where I can lead development and keep writing frontend code. [See the projects behind each role](https://xiaozihao.github.io/cv/#roles). [Email me](mailto:xiaozihao92@gmail.com) or read [how I think about agents that keep working after a chat ends](https://xiaozihao.github.io/blog/#personal-assistant).
+I’m open to **AI Engineer**, **AI Agent Engineer**, **AI Product Engineer** and **Web3 Engineer** roles in Shanghai, Shenzhen and Hong Kong. I also welcome conversations with teams in Japan. I’m especially interested in teams where I can lead development and keep writing frontend code. [See the projects behind each role](https://xiaozihao.github.io/cv/#roles). [Email me](mailto:xiaozihao92@gmail.com) or read [how I think about agents that keep working after a chat ends](https://xiaozihao.github.io/blog/#personal-assistant).
 
-### [日本の採用・開発担当の方へ](https://xiaozihao.github.io/ja/)
+### 日本の採用担当者とエンジニアの方へ
 
-AIエンジニアの肖子浩（Zihao Xiao）です。約20名のチームを率いながら、React と TypeScript でプロダクトを開発しています。日本企業からの採用、リモートでの業務委託、共同開発のご相談を歓迎します。
+[肖子浩（Zihao Xiao）](https://xiaozihao.github.io/ja/)です。約20名のチームを率い、私も React と TypeScript で開発しています。日本のチームからの採用や、リモートでの業務委託・共同開発のご相談を歓迎します。
 
-- **AIエージェント開発** — [X-Agent](https://xiaozihao.github.io/ja/work/x-agent/) で、顧客が自分でアプリを試して公開できる画面を実装し、作業を再開するためのソース復元を設計しました。[React の非同期処理を検証した記事](https://zenn.dev/lessthanno/articles/3077a9ebb487f6)
-- **ウォレットと決済** — Web3エンジニアとして [Tavi のウォレット連携](https://xiaozihao.github.io/ja/work/tavi/) を主導し、[Xpense の再送制御](https://xiaozihao.github.io/ja/work/xpense/) を実装しました。[USDC の桁数を検証した記事](https://qiita.com/lessthanno/items/9455bd573e0f3582cf44)
+- **AIエンジニア**として、[XerpaAI](https://xiaozihao.github.io/ja/work/xerpaai/) で編集者が複数のモデルの原稿を読み比べ、配信する案を選べる画面を設計しました。
+- **AIエージェントエンジニア**として、[X-Agent](https://xiaozihao.github.io/ja/work/x-agent/) のプレビューと公開機能を実装しました。実行環境の期限が切れても、保存したコードから作業を再開できるように設計しました。[Zenn で解説した再試行時の画面制御](https://zenn.dev/lessthanno/articles/3077a9ebb487f6)
+- **Web3エンジニア**として、[Tavi のウォレット連携](https://xiaozihao.github.io/ja/work/tavi/) を主導しました。[Xpense](https://xiaozihao.github.io/ja/work/xpense/) では、決済証明を受け取った場合に限り、リクエストを最大1回だけ再送する処理を実装しました。[実装差分](https://github.com/xagentAI/xpense/commit/c382908a06f78ad359ea2035a0d5f9f107479ed1) · [Qiita で解説した HTTP 402 の処理](https://qiita.com/lessthanno/items/ff3b2ed1fe938a7a1ce1) · [USDC の桁数の検証](https://qiita.com/lessthanno/items/9455bd573e0f3582cf44)
 
-[職務経歴書](https://xiaozihao.github.io/ja/cv/) · [日本語の技術記事](https://xiaozihao.github.io/ja/blog/) · [開発のご相談](https://xiaozihao.github.io/ja/#hire)
+私の UXLINK での役職は [CryptoRank](https://cryptorank.io/persons/zihao-xiao) に掲載されています。Xpense とウォレットの連携については [OneKey の日本語記事](https://onekey.so/blog/ja/ecosystem/x-agent-open-sources-xpense-with-okx-integration-a-new-payment-control-plane-for-autonomous-ai-economies-20260728180602/) で紹介されています。
+
+[日本語の開発事例](https://xiaozihao.github.io/ja/#results) · [職務経歴書](https://xiaozihao.github.io/ja/cv/) · [技術記事](https://xiaozihao.github.io/ja/blog/) · [Zenn](https://zenn.dev/lessthanno) · [Qiita](https://qiita.com/lessthanno) · [採用・開発のご相談](https://xiaozihao.github.io/ja/#hire)
