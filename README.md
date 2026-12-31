@@ -4,7 +4,7 @@
 
 [**Zihao Xiao (Haozi) · 肖子浩**](https://xiaozihao.github.io/) · **AI Engineer & AI Agent Tech Lead**
 
-I lead a product and engineering team of about 20. I work directly with customers, set priorities and build the core interfaces in React and TypeScript. I also go by [Haozi](https://bonjour.bio/r5pdwl).
+I lead a product and engineering team of about 10. I work directly with customers, set priorities and build the core interfaces in React and TypeScript. I also go by [Haozi](https://bonjour.bio/r5pdwl).
 
 At [X-Agent](https://xiaozihao.github.io/work/x-agent/), I built the preview and publishing tools so customers can test an app and share a working link. I designed source recovery so they can keep editing after a sandbox expires. [Try X-Agent ↗](https://xagt.ai/)
 
@@ -16,7 +16,7 @@ I also designed how [XerpaAI](https://xiaozihao.github.io/work/xerpaai/) helps m
 
 ### Web3 and crypto payments
 
-For [Xpense](https://xiaozihao.github.io/work/xpense/), I implemented the [HTTP 402 payment flow](https://github.com/xagentAI/xpense/commit/c382908a06f78ad359ea2035a0d5f9f107479ed1) for AI tools. [OneKey’s overview](https://onekey.so/blog/ecosystem/x-agent-open-sources-xpense-with-okx-integration-a-new-payment-control-plane-for-autonomous-ai-economies-20260728180602/) explains the SDK. [CryptoRank](https://cryptorank.io/persons/zihao-xiao) lists my role at UXLINK. [XerpaAI’s team post](https://www.linkedin.com/posts/xerpaai_ai-growth-agent-activity-7398653643513622528-R-Pj) covers my engineering work there.
+For [Xpense](https://xiaozihao.github.io/work/xpense/), I implemented the [HTTP 402 payment flow](https://github.com/xagentAI/xpense/commit/c382908a06f78ad359ea2035a0d5f9f107479ed1) for AI tools. [Try the duplicate order demo](https://xiaozihao.github.io/work/xpense/#retry-lab) to compare what happens when a customer submits an order again. [OneKey’s overview](https://onekey.so/blog/ecosystem/x-agent-open-sources-xpense-with-okx-integration-a-new-payment-control-plane-for-autonomous-ai-economies-20260728180602/) explains the SDK. [CryptoRank](https://cryptorank.io/persons/zihao-xiao) lists my role at UXLINK. [XerpaAI’s team post](https://www.linkedin.com/posts/xerpaai_ai-growth-agent-activity-7398653643513622528-R-Pj) covers my engineering work there.
 
 At the X-Agent MCP hackathon, I merged 36 pull requests from 31 other GitHub accounts. Two examples are [#83](https://github.com/xagentAI/xagt-plugin/pull/83) and [#87](https://github.com/xagentAI/xagt-plugin/pull/87).
 
@@ -32,12 +32,14 @@ I’m open to **AI Engineer**, **AI Agent Engineer**, **AI Product Engineer** an
 
 ### 日本の採用担当者とエンジニアの方へ
 
-[肖子浩（Zihao Xiao）](https://xiaozihao.github.io/ja/)です。約20名のチームを率い、私も React と TypeScript で開発しています。日本のチームからの採用や、リモートでの業務委託・共同開発のご相談を歓迎します。
+[肖子浩（Zihao Xiao）](https://xiaozihao.github.io/ja/)です。約10名のチームを率い、私も React と TypeScript で開発しています。日本企業への転職や、リモートでの[業務委託・共同開発](https://xiaozihao.github.io/ja/services/fde/)を希望しています。
 
 - **AIエンジニア**として、[XerpaAI](https://xiaozihao.github.io/ja/work/xerpaai/) で編集者が複数のモデルの原稿を読み比べ、配信する案を選べる画面を設計しました。
 - **AIエージェントエンジニア**として、[X-Agent](https://xiaozihao.github.io/ja/work/x-agent/) のプレビューと公開機能を実装しました。実行環境の期限が切れても、保存したコードから作業を再開できるように設計しました。[Zenn で解説した再試行時の画面制御](https://zenn.dev/lessthanno/articles/3077a9ebb487f6)
 - **Web3エンジニア**として、[Tavi のウォレット連携](https://xiaozihao.github.io/ja/work/tavi/) を主導しました。[Xpense](https://xiaozihao.github.io/ja/work/xpense/) では、決済証明を受け取った場合に限り、リクエストを最大1回だけ再送する処理を実装しました。[実装差分](https://github.com/xagentAI/xpense/commit/c382908a06f78ad359ea2035a0d5f9f107479ed1) · [Qiita で解説した HTTP 402 の処理](https://qiita.com/lessthanno/items/ff3b2ed1fe938a7a1ce1) · [USDC の桁数の検証](https://qiita.com/lessthanno/items/9455bd573e0f3582cf44)
 
-私の UXLINK での役職は [CryptoRank](https://cryptorank.io/persons/zihao-xiao) に掲載されています。Xpense とウォレットの連携については [OneKey の日本語記事](https://onekey.so/blog/ja/ecosystem/x-agent-open-sources-xpense-with-okx-integration-a-new-payment-control-plane-for-autonomous-ai-economies-20260728180602/) で紹介されています。
+応答が途切れたとき、注文は何件残るでしょうか。[注文の重複を試せるデモ](https://xiaozihao.github.io/ja/work/xpense/#retry-lab)で、同じキーを使う場合と新しいキーを使う場合を比較できます。ウォレットは不要です。
+
+[Open AGI のパネル](https://luma.com/88etf2ms)には Haozi 名義で登壇しました。UXLINK での役職は [CryptoRank](https://cryptorank.io/persons/zihao-xiao) に掲載されています。Xpense とウォレットの連携については [OneKey の日本語記事](https://onekey.so/blog/ja/ecosystem/x-agent-open-sources-xpense-with-okx-integration-a-new-payment-control-plane-for-autonomous-ai-economies-20260728180602/) で紹介されています。
 
 [日本語の開発事例](https://xiaozihao.github.io/ja/#results) · [職務経歴書](https://xiaozihao.github.io/ja/cv/) · [技術記事](https://xiaozihao.github.io/ja/blog/) · [Zenn](https://zenn.dev/lessthanno) · [Qiita](https://qiita.com/lessthanno) · [採用・開発のご相談](https://xiaozihao.github.io/ja/#hire)
